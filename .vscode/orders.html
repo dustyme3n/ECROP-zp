@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Orders &amp; Tracking - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>My Orders &amp; Tracking</h1>
+    <p>View your order history, track order numbers, or cancel eligible pending orders.</p>
+
+    <div id="orders-alert" class="ecrop-alert"></div>
+
+    <form id="track-form" class="ecrop-toolbar">
+      <input type="text" id="track-number" placeholder="Track by Order # (e.g., ECP-...)" required>
+      <button type="submit" class="btn btn-sm">Track Order</button>
+    </form>
+    <div id="track-result" class="ecrop-alert"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Order #</th>
+          <th>Items</th>
+          <th>Total (Rs)</th>
+          <th>Payment</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="orders-tbody">
+        <tr><td colspan="6" class="ecrop-loading">Loading orders...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/orders.js"></script>
+</body>
+</html>

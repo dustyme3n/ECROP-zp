@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accept Order - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="seller.html">Buyer requests</a>
+    <a href="acceptorder.html">Accept Order</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>Accept an Order</h1>
+    <p>Check the order below, then accept it and set a delivery deadline.</p>
+
+    <div id="accept-alert" class="ecrop-alert"></div>
+
+    <label for="order-selector">Select Order</label>
+    <select id="order-selector"></select>
+
+    <h2>Order details</h2>
+    <table>
+      <tbody id="order-details-tbody">
+        <tr>
+          <td colspan="2" class="ecrop-loading">Loading orders...</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- after pressing the button, the seller confirms the order decision -->
+    <form id="accept-order-form" action="seller.html">
+
+      <h2>Your decision</h2>
+      <label class="pay-option">
+        <input type="radio" name="decision" value="accept" checked> Accept this order
+      </label>
+      <label class="pay-option">
+        <input type="radio" name="decision" value="reject"> Reject this order
+      </label>
+
+      <label for="deadline">Delivery deadline (last date)</label>
+      <input type="date" id="deadline" required>
+
+      <label for="time">Delivery time</label>
+      <select id="time">
+        <option>Morning (6 am - 11 am)</option>
+        <option>Afternoon (11 am - 4 pm)</option>
+        <option>Evening (4 pm - 7 pm)</option>
+      </select>
+
+      <label for="note">Message to buyer (optional)</label>
+      <textarea id="note" rows="3" placeholder="Example: I will call you before delivery."></textarea>
+
+      <p class="small">If you reject the order, write the reason in the message box.</p>
+
+      <button type="submit">Confirm</button>
+    </form>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/acceptorder.js"></script>
+</body>
+</html>

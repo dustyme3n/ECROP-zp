@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crop Details - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <div id="product-alert" class="ecrop-alert"></div>
+    <div id="product-detail-container" class="ecrop-loading">Loading crop details...</div>
+
+    <h2>Reviews</h2>
+    <div id="reviews-list" class="small">Loading reviews...</div>
+
+    <form id="review-form" style="margin-top: 16px;">
+      <label for="review-rating">Your Rating (1-5)</label>
+      <select id="review-rating" required>
+        <option value="5">5 - Excellent</option>
+        <option value="4">4 - Good</option>
+        <option value="3">3 - Average</option>
+        <option value="2">2 - Fair</option>
+        <option value="1">1 - Poor</option>
+      </select>
+
+      <label for="review-comment">Comment</label>
+      <textarea id="review-comment" rows="3" placeholder="Share crop quality and delivery feedback..."></textarea>
+
+      <button type="submit">Submit Review</button>
+    </form>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

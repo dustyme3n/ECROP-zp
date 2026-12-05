@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>User Profile</h1>
+    <p>Update your personal details or change your password.</p>
+
+    <div id="profile-alert" class="ecrop-alert"></div>
+
+    <form id="profile-form">
+      <label for="prof-name">Full Name</label>
+      <input type="text" id="prof-name" required>
+
+      <label for="prof-email">Email</label>
+      <input type="email" id="prof-email" disabled>
+
+      <label for="prof-phone">Phone</label>
+      <input type="text" id="prof-phone">
+
+      <label for="prof-location">Location</label>
+      <input type="text" id="prof-location">
+
+      <label for="prof-address">Delivery Address</label>
+      <textarea id="prof-address" rows="2"></textarea>
+
+      <button type="submit">Save Profile</button>
+    </form>
+
+    <h2>Change Password</h2>
+    <form id="password-form">
+      <label for="cur-password">Current Password</label>
+      <input type="password" id="cur-password" required>
+
+      <label for="new-password">New Password (min 6 characters)</label>
+      <input type="password" id="new-password" minlength="6" required>
+
+      <button type="submit">Update Password</button>
+    </form>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

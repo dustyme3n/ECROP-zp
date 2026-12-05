@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose Role - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" id="nav-logout">Logout</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>Who are you?</h1>
+    <p>Choose how you want to use the website.</p>
+
+    <!-- each link opens a different page -->
+    <a class="btn" id="btn-buyer" href="buyer.html">I am a Buyer</a>
+    <a class="btn" id="btn-seller" href="seller.html">I am a Seller</a>
+    <span id="admin-role-slot"></span>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/role.js"></script>
+</body>
+</html>

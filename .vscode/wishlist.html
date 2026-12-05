@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wishlist - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>My Wishlist</h1>
+    <p>Saved crops you plan to order later.</p>
+
+    <div id="wishlist-alert" class="ecrop-alert"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Crop</th>
+          <th>Seller</th>
+          <th>Location</th>
+          <th>Price (Rs/kg)</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="wishlist-tbody">
+        <tr><td colspan="5" class="ecrop-loading">Loading wishlist...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/wishlist.js"></script>
+</body>
+</html>

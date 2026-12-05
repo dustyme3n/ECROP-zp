@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Cart - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>Add Vegetables to Cart</h1>
+    <p>Type how many kg you want. Leave 0 for vegetables you do not need.</p>
+
+    <div id="cart-alert" class="ecrop-alert"></div>
+
+    <form id="cart-form" action="payment.html">
+      <table>
+        <thead>
+          <tr>
+            <th>Vegetable</th>
+            <th>Price (Rs/kg)</th>
+            <th>Quantity (kg)</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-tbody">
+          <tr>
+            <td colspan="4" class="ecrop-loading">Loading cart...</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="ecrop-stat-card" style="text-align: left; margin-bottom: 14px;">
+        <p class="small">Subtotal: <strong id="cart-subtotal">Rs 0.00</strong> | Delivery: <strong id="cart-delivery">Rs 0.00</strong> | Total: <strong id="cart-total">Rs 0.00</strong></p>
+      </div>
+
+      <button type="submit">Go to payment</button>
+      <button type="button" id="clear-cart-btn" class="btn btn-secondary" style="margin-top: 8px;">Clear cart</button>
+    </form>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

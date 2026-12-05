@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="seller.html">Seller View</a>
+    <a href="admin.html">Admin Dashboard</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>Admin Dashboard</h1>
+    <p>Live store analytics, crop management, categories, customers, and orders.</p>
+
+    <div id="admin-alert" class="ecrop-alert"></div>
+
+    <div class="ecrop-stats-grid" id="admin-stats-grid">
+      <div class="ecrop-stat-card"><div class="stat-value" id="stat-users">-</div><div class="stat-label">Total Users</div></div>
+      <div class="ecrop-stat-card"><div class="stat-value" id="stat-products">-</div><div class="stat-label">Total Products</div></div>
+      <div class="ecrop-stat-card"><div class="stat-value" id="stat-orders">-</div><div class="stat-label">Total Orders</div></div>
+      <div class="ecrop-stat-card"><div class="stat-value" id="stat-pending">-</div><div class="stat-label">Pending Orders</div></div>
+      <div class="ecrop-stat-card"><div class="stat-value" id="stat-revenue">-</div><div class="stat-label">Total Revenue (Rs)</div></div>
+    </div>
+
+    <h2>Manage Categories</h2>
+    <form id="admin-category-form" class="ecrop-toolbar">
+      <input type="text" id="cat-name" placeholder="New category name" required>
+      <input type="text" id="cat-desc" placeholder="Description (optional)">
+      <button type="submit" class="btn btn-sm">Add Category</button>
+    </form>
+    <table>
+      <thead><tr><th>Name</th><th>Slug</th><th>Description</th><th>Action</th></tr></thead>
+      <tbody id="admin-categories-tbody"></tbody>
+    </table>
+
+    <h2>Manage Products</h2>
+    <form id="admin-product-form" enctype="multipart/form-data">
+      <input type="hidden" id="edit-product-id">
+      <div class="ecrop-toolbar">
+        <input type="text" id="prod-name" name="name" placeholder="Crop name" required>
+        <select id="prod-category" name="category" required></select>
+        <input type="number" id="prod-price" name="price" placeholder="Price (Rs/kg)" min="1" required>
+        <input type="number" id="prod-stock" name="stockKg" placeholder="Stock (kg)" min="0" value="100" required>
+      </div>
+      <div class="ecrop-toolbar">
+        <input type="text" id="prod-seller-name" name="sellerName" placeholder="Seller name" required>
+        <input type="text" id="prod-seller-phone" name="sellerPhone" placeholder="Seller phone" required>
+        <input type="text" id="prod-location" name="location" placeholder="Location" required>
+        <label class="pay-option"><input type="checkbox" id="prod-featured" name="isFeatured"> Featured</label>
+      </div>
+      <label for="prod-image">Product Image (Cloudinary / Upload)</label>
+      <input type="file" id="prod-image" name="image" accept="image/jpeg,image/png,image/webp">
+      <button type="submit" id="prod-submit-btn">Save Product</button>
+      <button type="button" id="prod-cancel-edit" class="btn btn-secondary" style="display:none;margin-top:6px;">Cancel Edit</button>
+    </form>
+    <table>
+      <thead><tr><th>Crop</th><th>Category</th><th>Price</th><th>Stock</th><th>Location</th><th>Actions</th></tr></thead>
+      <tbody id="admin-products-tbody"></tbody>
+    </table>
+
+    <h2>Manage Orders</h2>
+    <table>
+      <thead><tr><th>Order #</th><th>Customer</th><th>Total</th><th>Payment</th><th>Status</th><th>Update</th></tr></thead>
+      <tbody id="admin-orders-tbody"></tbody>
+    </table>
+
+    <h2>Manage Customers &amp; Users</h2>
+    <table>
+      <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody id="admin-users-tbody"></tbody>
+    </table>
+
+    <h2>Sales Statistics (Daily)</h2>
+    <table>
+      <thead><tr><th>Date</th><th>Orders</th><th>Revenue (Rs)</th></tr></thead>
+      <tbody id="admin-sales-tbody"></tbody>
+    </table>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

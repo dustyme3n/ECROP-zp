@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <div class="box">
+    <h1>ECROP.zp</h1>
+    <p>Log in to buy or sell fresh crops directly.</p>
+
+    <div id="auth-message" class="ecrop-alert"></div>
+
+    <!-- action tells the browser which page to open after pressing Login -->
+    <form id="login-form" action="role.html">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="small">New here? <a href="register.html">Create an account</a> | <a href="forgot-password.html">Forgot password?</a></p>
+    <p><a href="about.html">About this website</a></p>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

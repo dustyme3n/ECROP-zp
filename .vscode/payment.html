@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>Payment</h1>
+
+    <div id="payment-alert" class="ecrop-alert"></div>
+    <div id="order-summary-box" class="ecrop-stat-card" style="text-align: left; margin-bottom: 14px;">
+      <p class="small">Loading order summary...</p>
+    </div>
+
+    <form id="payment-form" action="orders.html">
+
+      <h2>Delivery details</h2>
+      <label for="name">Full name</label>
+      <input type="text" id="name" required>
+
+      <label for="phone">Phone number</label>
+      <input type="text" id="phone" placeholder="98XXXXXXXX" required>
+
+      <label for="address">Delivery address</label>
+      <textarea id="address" rows="3" required></textarea>
+
+      <h2>How do you want to pay?</h2>
+      <!-- radio buttons: only one can be chosen because they share the same name -->
+      <label class="pay-option">
+        <input type="radio" name="pay" value="cod" checked> Cash on Delivery (COD)
+      </label>
+      <label class="pay-option">
+        <input type="radio" name="pay" value="khalti"> Khalti Digital Wallet (Nepal)
+      </label>
+      <label class="pay-option">
+        <input type="radio" name="pay" value="card"> Credit / Debit Card (Stripe)
+      </label>
+
+      <p id="gateway-notice" class="small"></p>
+
+      <h2>Card details</h2>
+      <p class="small">Fill this part only if you chose card payment.</p>
+
+      <label for="cardname">Name on card</label>
+      <input type="text" id="cardname">
+
+      <label for="cardnumber">Card number</label>
+      <input type="text" id="cardnumber" maxlength="16" placeholder="16 digit number">
+
+      <label for="expiry">Expiry date</label>
+      <input type="month" id="expiry">
+
+      <label for="cvv">CVV</label>
+      <input type="password" id="cvv" maxlength="3" placeholder="3 digits">
+
+      <button type="submit">Place order</button>
+    </form>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/payment.js"></script>
+</body>
+</html>

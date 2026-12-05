@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crops for Buyers - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>Available Crops</h1>
+    <p>These crops are for sale right now. Prices are per kg.</p>
+
+    <div id="buyer-alert" class="ecrop-alert"></div>
+
+    <div class="ecrop-toolbar">
+      <input type="text" id="filter-search" placeholder="Search crop, seller, or location...">
+      <select id="filter-category">
+        <option value="">All Categories</option>
+      </select>
+      <select id="filter-sort">
+        <option value="newest">Sort: Featured &amp; Newest</option>
+        <option value="price_asc">Price: Low to High</option>
+        <option value="price_desc">Price: High to Low</option>
+        <option value="rating">Top Rated</option>
+      </select>
+      <label class="pay-option">
+        <input type="checkbox" id="filter-featured"> Featured only
+      </label>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Crop</th>
+          <th>Seller</th>
+          <th>Seller phone</th>
+          <th>Location</th>
+          <th>Price (Rs/kg)</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="crops-tbody">
+        <tr>
+          <td colspan="6" class="ecrop-loading">Loading crops...</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="ecrop-pagination">
+      <button type="button" class="btn btn-sm btn-secondary" id="prev-page">Previous</button>
+      <span class="small" id="page-info">Page 1</span>
+      <button type="button" class="btn btn-sm btn-secondary" id="next-page">Next</button>
+    </div>
+
+    <a class="btn" href="cart.html">Go to cart</a>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/buyer.js"></script>
+</body>
+</html>

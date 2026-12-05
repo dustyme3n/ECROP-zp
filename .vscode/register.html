@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <div class="box">
+    <h1>Create Account - ECROP.zp</h1>
+    <p>Sign up to buy or sell fresh crops directly.</p>
+
+    <div id="register-alert" class="ecrop-alert"></div>
+
+    <form id="register-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+
+      <label for="phone">Phone</label>
+      <input type="text" id="phone" placeholder="98XXXXXXXX">
+
+      <label for="location">Location / City</label>
+      <input type="text" id="location" placeholder="e.g., Kathmandu">
+
+      <label for="role">Account Type</label>
+      <select id="role">
+        <option value="customer">Buyer (Customer)</option>
+        <option value="seller">Seller (Farmer / Supplier)</option>
+      </select>
+
+      <label for="password">Password (min 6 characters)</label>
+      <input type="password" id="password" minlength="6" placeholder="Create password" required>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p class="small">Already have an account? <a href="index.html">Back to Login</a></p>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

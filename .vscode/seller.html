@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crops for Sellers - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="role.html">Change role</a>
+    <a href="seller.html">Buyer requests</a>
+    <a href="acceptorder.html">Accept Order</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>Buyers Looking for Crops</h1>
+    <p>These buyers want to purchase crops. Call them to make a deal.</p>
+
+    <div id="seller-alert" class="ecrop-alert"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Buyer</th>
+          <th>Crop wanted</th>
+          <th>Quantity (kg)</th>
+          <th>Contact</th>
+          <th>Address</th>
+        </tr>
+      </thead>
+      <tbody id="buyer-requests-tbody">
+        <tr>
+          <td colspan="5" class="ecrop-loading">Loading buyer requests...</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <a class="btn" href="acceptorder.html">Manage Pending Orders</a>
+
+    <h2>List a New Crop for Sale</h2>
+    <form id="seller-add-crop-form" enctype="multipart/form-data">
+      <label for="crop-name">Crop Name</label>
+      <input type="text" id="crop-name" name="name" placeholder="e.g., Fresh Red Potato" required>
+
+      <label for="crop-category">Category</label>
+      <select id="crop-category" name="category" required></select>
+
+      <label for="crop-price">Price (Rs/kg)</label>
+      <input type="number" id="crop-price" name="price" min="1" required>
+
+      <label for="crop-stock">Available Stock (kg)</label>
+      <input type="number" id="crop-stock" name="stockKg" min="1" value="100" required>
+
+      <label for="crop-location">Location</label>
+      <input type="text" id="crop-location" name="location" placeholder="e.g., Dhading" required>
+
+      <label for="crop-image">Product Image (optional)</label>
+      <input type="file" id="crop-image" name="image" accept="image/jpeg,image/png,image/webp">
+
+      <button type="submit">Publish Crop</button>
+    </form>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/seller.js"></script>
+</body>
+</html>

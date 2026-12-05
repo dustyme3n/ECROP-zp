@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - ECROP.zp</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app-ui.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Login</a>
+    <a href="role.html">Choose Role</a>
+    <a href="buyer.html">Crops</a>
+    <a href="cart.html">My Cart</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="box">
+    <h1>About ECROP.zp</h1>
+    <p>ECROP.zp connects local farmers and fresh crop buyers directly with transparent pricing per kg.</p>
+
+    <h2>Platform Features</h2>
+    <p class="small">Browse fresh vegetables, manage your shopping cart and wishlist, pay via Cash on Delivery, Khalti, or Card, track order status in real time, and manage crops as a seller or administrator.</p>
+
+    <a class="btn" href="buyer.html">Browse Crops</a>
+    <a class="btn btn-secondary" href="index.html">Login / Register</a>
+  </div>
+
+  <script src="js/env.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const user = window.EcropAPI.getStoredUser();
+      if (user) window.EcropUI.enhanceNav(user);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+/* Additive layout & UI state styles preserving style.css completely intact */
+body {
+  flex-direction: column;
+  padding: 20px 12px;
+}
+
+nav {
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 18px;
+  padding: 12px 18px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+  color: #37719b;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.box {
+  width: 100%;
+  max-width: 920px;
+  background: #fff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.box h1 {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.box h2 {
+  font-size: 20px;
+  text-align: left;
+  margin: 18px 0 10px;
+}
+
+.box label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.box textarea,
+.box select {
+  width: 100%;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 5px;
+  border: 1px solid #e0e0e0;
+  outline: none;
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.box .pay-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.box .pay-option input[type="radio"],
+.box .pay-option input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+
+.btn,
+a.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #38863b;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 15px;
+  margin: 6px 6px 6px 0;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover,
+a.btn:hover {
+  background: #2e6f31;
+}
+
+.btn-secondary {
+  background: #37719b;
+}
+
+.btn-secondary:hover {
+  background: #2a5879;
+}
+
+.btn-danger {
+  background: #c0392b;
+}
+
+.btn-danger:hover {
+  background: #992d22;
+}
+
+.btn-sm {
+  padding: 6px 10px;
+  font-size: 13px;
+  width: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 18px;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid #e2e2e2;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #f3f6fb;
+  font-weight: 700;
+}
+
+.small {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Filter bar, pagination, stats & notifications */
+.ecrop-toolbar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.ecrop-toolbar input,
+.ecrop-toolbar select {
+  margin-bottom: 0;
+  border: 1px solid #dcdcdc;
+}
+
+.ecrop-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  gap: 10px;
+}
+
+.ecrop-alert {
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin: 12px 0;
+  font-size: 14px;
+  display: none;
+}
+
+.ecrop-alert-error {
+  background: #fdecea;
+  color: #a93226;
+  border: 1px solid #f5c6cb;
+}
+
+.ecrop-alert-success {
+  background: #eaf7ec;
+  color: #1e6b29;
+  border: 1px solid #b8e2bf;
+}
+
+.ecrop-alert-info {
+  background: #eef5fb;
+  color: #2c5c82;
+  border: 1px solid #c5ddf0;
+}
+
+.ecrop-loading {
+  padding: 14px;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}
+
+.ecrop-toast-container {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 340px;
+}
+
+.ecrop-toast {
+  padding: 12px 16px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: opacity 0.3s ease;
+}
+
+.ecrop-toast-success { background: #38863b; }
+.ecrop-toast-error { background: #c0392b; }
+.ecrop-toast-info { background: #37719b; }
+.ecrop-toast-hide { opacity: 0; }
+
+.ecrop-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 14px 0 20px;
+}
+
+.ecrop-stat-card {
+  background: #f7f9fc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px;
+  text-align: center;
+}
+
+.ecrop-stat-card .stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #38863b;
+}
+
+.ecrop-stat-card .stat-label {
+  font-size: 12px;
+  color: #555;
+  margin-top: 4px;
+}
+
+.ecrop-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #eef5fb;
+  color: #2c5c82;
+}
+
+.ecrop-crop-thumb {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 6px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+@media (max-width: 640px) {
+  .box {
+    padding: 16px;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
